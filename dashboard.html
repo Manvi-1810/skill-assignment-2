@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Namma Kudla – Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="dashboard">
+
+<header>
+  <nav class="nav">
+    <div class="logo"><span>🌊</span> Namma Kudla</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="blog.html">Blog</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="guides.html">Guides</a>
+      <a href="stories.html">Travel Stories</a>
+      <a href="dashboard.html" class="active">Dashboard</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section>
+    <div class="section-header">
+      <div>
+        <h2>Dashboard Overview</h2>
+        <p>Quick snapshot of users, posts and recent activity.</p>
+      </div>
+    </div>
+
+    <div class="dashboard-grid">
+      <div class="stat-card">
+        <h4>Total Users</h4>
+        <div class="stat-value" id="stat-users">0</div>
+        <div class="stat-sub">Visitors • Bloggers • Guides</div>
+      </div>
+      <div class="stat-card">
+        <h4>Total Posts</h4>
+        <div class="stat-value" id="stat-posts">0</div>
+        <div class="stat-sub">Blog + Travel Stories</div>
+      </div>
+      <div class="stat-card">
+        <h4>Total Destinations</h4>
+        <div class="stat-value" id="stat-destinations">0</div>
+        <div class="stat-sub">Mapped & listed spots</div>
+      </div>
+      <div class="stat-card">
+        <h4>Comments</h4>
+        <div class="stat-value" id="stat-comments">0</div>
+        <div class="stat-sub">Across all blog posts</div>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>User Role Distribution</h3>
+        <p style="font-size:0.8rem;color:var(--text-muted);">
+          Visual overview of Visitors, Bloggers, and Guides.
+        </p>
+        <div class="bar-chart" id="role-chart"></div>
+      </div>
+
+      <div class="card">
+        <h3>Add User (Demo User Management)</h3>
+        <form class="user-form" id="user-form">
+          <div class="form-row-2">
+            <div>
+              <label for="user-name">Name</label><br>
+              <input type="text" id="user-name" required placeholder="User name">
+            </div>
+            <div>
+              <label for="user-role">Role</label><br>
+              <select id="user-role" required>
+                <option value="Visitor">Visitor</option>
+                <option value="Blogger">Blogger</option>
+                <option value="Guide">Guide</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="btn-primary" style="width:max-content;">Add User</button>
+        </form>
+      </div>
+    </div>
+
+    <div style="margin-top:1.5rem;">
+      <h3 style="margin-bottom:0.7rem;">User Accounts</h3>
+      <table class="dashboard-table" id="user-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Name</th>
+            <th>Role</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © <span id="year"></span> Namma Kudla Travel Blog
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

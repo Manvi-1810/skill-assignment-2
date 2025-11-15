@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Namma Kudla – Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+
+<header>
+  <nav class="nav">
+    <div class="logo"><span>🌊</span> Namma Kudla</div>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="blog.html">Blog</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="guides.html">Guides</a>
+      <a href="stories.html">Travel Stories</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section>
+    <div class="hero">
+      <div class="hero-text">
+        <div class="hero-badge">✨ Authentic stories from Kudla explorers</div>
+        <h1>Discover <span>Namma Kudla</span> – where sea breeze meets culture.</h1>
+        <p>
+          From serene beaches and bustling markets to century-old temples and lip-smacking street food,
+          Namma Kudla (Mangaluru) is more than a destination – it’s a feeling.
+        </p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="blog.html">Explore Blog Posts</a>
+          <a class="btn-outline" href="destinations.html">Top Destinations</a>
+        </div>
+        <div class="hero-meta">
+          <div>
+            <strong>🌴 Culture & Heritage</strong><br>
+            Yakshagana, Bhoota Kola, temples & tiled-roof houses.
+          </div>
+          <div>
+            <strong>🌊 Nature & Adventure</strong><br>
+            Beaches, rivers, hills & hidden backwaters.
+          </div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <h3>Kudla at a glance</h3>
+        <p>Sunset at Tannirbhavi, waves at Panambur, and the aroma of gadbad ice cream – all in one city.</p>
+        <div class="hero-card">
+          <strong>Live Highlights</strong><br>
+          • Guides, travellers & bloggers<br>
+          • Featured destinations<br>
+          • Real stories from Namma Kudla
+        </div>
+      </div>
+    </div>
+
+    <div class="section-header">
+      <div>
+        <h2>Featured Posts</h2>
+        <p>Handpicked experiences from bloggers exploring Kudla.</p>
+      </div>
+    </div>
+    <div class="grid" id="home-featured-posts"></div>
+
+    <div class="section-header">
+      <div>
+        <h2>Popular Destinations</h2>
+        <p>Start your journey with these must-visit spots.</p>
+      </div>
+    </div>
+    <div class="grid" id="home-popular-destinations"></div>
+
+    <div class="section-header">
+      <div>
+        <h2>Stay in the loop</h2>
+        <p>Get new stories, guides and local tips straight to your inbox.</p>
+      </div>
+    </div>
+    <div class="card">
+      <form class="newsletter-form" id="newsletter-form">
+        <div class="form-row-2">
+          <div>
+            <label for="newsletter-name">Name</label><br>
+            <input type="text" id="newsletter-name" placeholder="Your name" required>
+          </div>
+          <div>
+            <label for="newsletter-email">Email</label><br>
+            <input type="email" id="newsletter-email" placeholder="you@example.com" required>
+          </div>
+        </div>
+        <button type="submit" class="btn-primary" style="width:max-content;">Subscribe</button>
+        <small style="color:var(--text-muted);">
+          We respect your privacy. No spam, only travel goodness. ✈️
+        </small>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © <span id="year"></span> Namma Kudla Travel Blog • Built with HTML, CSS & JavaScript
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

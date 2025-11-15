@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Namma Kudla – Contact</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="contact">
+
+<header>
+  <nav class="nav">
+    <div class="logo"><span>🌊</span> Namma Kudla</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="blog.html">Blog</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="guides.html">Guides</a>
+      <a href="stories.html">Travel Stories</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section>
+    <div class="section-header">
+      <div>
+        <h2>Contact & Connect</h2>
+        <p>Questions, collaborations, or feedback? We’d love to hear from you.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Send a message</h3>
+        <form class="contact-form" id="contact-form">
+          <div class="form-row-2">
+            <div>
+              <label for="contact-name">Name</label><br>
+              <input type="text" id="contact-name" required placeholder="Your name">
+            </div>
+            <div>
+              <label for="contact-email">Email</label><br>
+              <input type="email" id="contact-email" required placeholder="you@example.com">
+            </div>
+          </div>
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" required placeholder="Type your message here…"></textarea>
+          <button type="submit" class="btn-primary" style="width:max-content;">Send</button>
+        </form>
+      </div>
+      <div class="card">
+        <h3>Stay connected</h3>
+        <p style="font-size:0.9rem;color:var(--text-muted);">
+          Follow us for latest trails, food hunts and weekend plans in Namma Kudla.
+        </p>
+        <ul style="font-size:0.9rem;color:var(--text-muted);margin-top:0.4rem;margin-left:1.1rem;">
+          <li>Instagram: @namma_kudla_travel</li>
+          <li>Twitter: @kudla_trips</li>
+          <li>Email: hello@nammakudla.blog</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © <span id="year"></span> Namma Kudla Travel Blog
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
